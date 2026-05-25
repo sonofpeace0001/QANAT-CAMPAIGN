@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 19%;
+    --qanat-green: #B9FF8A;
+    --qanat-green-light: #D3FFB5;
+    --qanat-pink: #FF3273;
+    --qanat-crimson: #CC2B5E;
+    --qanat-dark: #303030;
+  }
+
+  .dark {
+    --background: 0 0% 19%;
+    --foreground: 94 100% 91%;
+  }
+
+  * {
+    @apply box-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-gray-100 dark:bg-gray-900;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-qanat-green/60 rounded-full;
+  }
+
+  ::selection {
+    background-color: #B9FF8A40;
+  }
+}
